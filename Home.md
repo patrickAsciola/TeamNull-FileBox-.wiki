@@ -1,0 +1,2 @@
+Welcome to the nullBox wiki!
+We are a platform for users to upload and share their files. All file types will be supported, but only word documents are available to be live edited. Users will also have the option to join a group if they like and upload and download from a shared folder only accessible by group members.
