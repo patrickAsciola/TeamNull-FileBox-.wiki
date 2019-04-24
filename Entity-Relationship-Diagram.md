@@ -1,1 +1,1 @@
-![entity](https://user-images.githubusercontent.com/31665210/56696851-0f1d3280-66bb-11e9-9232-ab63538f1250.png)
+![DatabaseDesign](https://user-images.githubusercontent.com/31665210/56698181-0cbcd780-66bf-11e9-8d92-c4d5490d8480.png)
