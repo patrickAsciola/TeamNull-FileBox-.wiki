@@ -1,0 +1,1 @@
+[[blob/master/NULLUSECASE.pdf]]
