@@ -1,0 +1,1 @@
+page designated for activity diagrams
