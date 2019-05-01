@@ -1,1 +1,2 @@
+![LogInActivity Diagrams (1)](https://user-images.githubusercontent.com/31665210/57044978-3f744c00-6c3a-11e9-903c-ad5cff334bc1.png)
 ![Activity Diagrams](http://ict.neit.edu/005112180/SeniorProject/ActivityDiagrams/activitydiagrams.png)
