@@ -1,1 +1,1 @@
-![Capture](https://user-images.githubusercontent.com/31665210/56700571-06cbf400-66c9-11e9-80d4-749a8b962058.PNG)
+![Gantt.pdf](https://github.com/patrickAsciola/TeamNull-FileBox-/files/3209401/Gantt.pdf)
